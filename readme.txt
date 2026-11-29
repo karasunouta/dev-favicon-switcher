@@ -1,10 +1,10 @@
-=== Dev Favicon Switcher ===
+=== Karasunouta Dev Favicon Switcher ===
 Contributors: karasunouta
 Tags: favicon, development, staging, site icon, admin bar
 Requires at least: 5.0
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 1.5.5
+Stable tag: 1.5.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Repository URI: https://github.com/karasunouta/dev-favicon-switcher
@@ -61,6 +61,11 @@ Yes! When you upload or select a new development favicon from the media library,
 5. Customizing the admin bar colors for easier environment identification, featuring a color picker with a live preview and quick reset options.
 
 == Changelog ==
+
+= 1.5.6 =
+* Compatibility: Verified compatibility with WordPress 7.2.
+* Change: Updated plugin display name to Karasunouta Dev Favicon Switcher.
+* Security: Escaped admin bar CSS output modifier with `esc_attr()`.
 
 = 1.5.5 =
 * Fix: Adjusted Japanese translation spacing and punctuation to align with the WordPress translation style guide.

@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: Dev Favicon Switcher
+ * Plugin Name: Karasunouta Dev Favicon Switcher
  * Plugin URI: https://karasunouta.com/en/wp-plugins/dev-favicon-switcher/
  * Description: Automatically switches favicon (site icon) between production and development environments.
- * Version: 1.5.5
+ * Version: 1.5.6
  * Requires at least: 5.0
  * Requires PHP: 7.0
  * Author: karasunouta
@@ -27,7 +27,7 @@ class Dev_Favicon_Switcher {
 	/**
 	 * プラグインバージョン
 	 */
-	const VERSION = '1.5.5';
+	const VERSION = '1.5.6';
 
 	/**
 	 * 管理バーのデフォルト背景色
@@ -819,12 +819,12 @@ class Dev_Favicon_Switcher {
 		echo '<style id="dev-favicon-admin-bar-css">' . "\n";
 
 		if ( ! empty( $bg_color ) ) {
-			echo '#wpadminbar { background-color: ' . esc_attr( $bg_color ) . $force . '; }' . "\n";
+			echo '#wpadminbar { background-color: ' . esc_attr( $bg_color ) . esc_attr( $force ) . '; }' . "\n";
 		}
 
 		if ( ! empty( $text_color ) ) {
-			echo '#wpadminbar, #wpadminbar .ab-item, #wpadminbar a.ab-item, #wpadminbar > #wp-toolbar span.ab-label, #wpadminbar > #wp-toolbar span.noticon { color: ' . esc_attr( $text_color ) . $force . '; }' . "\n";
-			echo '#wpadminbar .ab-icon::before, #wpadminbar .ab-item::before, #wpadminbar #adminbarsearch::before { color: ' . esc_attr( $text_color ) . $force . '; }' . "\n";
+			echo '#wpadminbar, #wpadminbar .ab-item, #wpadminbar a.ab-item, #wpadminbar > #wp-toolbar span.ab-label, #wpadminbar > #wp-toolbar span.noticon { color: ' . esc_attr( $text_color ) . esc_attr( $force ) . '; }' . "\n";
+			echo '#wpadminbar .ab-icon::before, #wpadminbar .ab-item::before, #wpadminbar #adminbarsearch::before { color: ' . esc_attr( $text_color ) . esc_attr( $force ) . '; }' . "\n";
 		}
 
 		echo '</style>' . "\n";
