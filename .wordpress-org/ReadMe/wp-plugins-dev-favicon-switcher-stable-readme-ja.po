@@ -1,25 +1,41 @@
-# Translation of Plugins - Dev Favicon Switcher - Development Readme (trunk) in Japanese
-# This file is distributed under the same license as the Plugins - Dev Favicon Switcher - Development Readme (trunk) package.
+# Translation of Plugins - Karasunouta Dev Favicon Switcher - Stable Readme (latest release) in Japanese
+# This file is distributed under the same license as the Plugins - Karasunouta Dev Favicon Switcher - Stable Readme (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-04-14 15:57:22+0000\n"
+"PO-Revision-Date: 2026-11-29 08:32:13+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: GlotPress/4.0.3\n"
+"X-Generator: GlotPress/4.1.0\n"
 "Language: ja_JP\n"
-"Project-Id-Version: Plugins - Dev Favicon Switcher - Development Readme (trunk)\n"
+"Project-Id-Version: Plugins - Karasunouta Dev Favicon Switcher - Stable Readme (latest release)\n"
+
+#. Plugin name.
+#, gp-priority: high
+msgid "Karasunouta Dev Favicon Switcher"
+msgstr "Karasunouta Dev Favicon Switcher"
 
 #. Short description.
 #, gp-priority: high
 msgid "Automatically switches your favicon (site icon) between production and development environments to prevent confusion."
 msgstr "本番環境と開発環境でファビコン (サイトアイコン) を自動的に切り替え、操作ミスを未然に防ぎます。"
 
-#. Plugin name.
-#, gp-priority: high
-msgid "Dev Favicon Switcher"
-msgstr "Dev Favicon Switcher"
+#. Found in description paragraph.
+msgid "For a detailed setup and usage guide, please check out our <a href=\"https://karasunouta.com/en/wp-plugins/dev-favicon-switcher/\">detailed guide</a>."
+msgstr "詳しい設定方法や使用方法についてはサイト内の<a href=\"https://karasunouta.com/wp-plugins/dev-favicon-switcher/\">紹介記事</a>をご覧ください。"
+
+#. Found in description list item.
+msgid "<strong>Admin Bar Styling</strong>: Customize the admin bar's background and text colors to clearly identify your development environment at a glance, with a live preview and easy reset options."
+msgstr "<strong>管理バーのデザイン設定</strong>: 管理バーの背景色と文字色をカスタマイズすることにより、開発環境を一目で識別できます。プレビューやリセット機能も備えています。"
+
+#. Screenshot description.
+msgid "Customizing the admin bar colors for easier environment identification, featuring a color picker with a live preview and quick reset options."
+msgstr "開発環境を識別しやすくするために管理バーの色をカスタマイズできます。プレビュー機能付きのカラーパレットと、簡便なリセット機能も備えています。"
+
+#. Screenshot description.
+msgid "The settings screen showing the dev favicon and admin bar styling already active in the browser."
+msgstr "設定画面です。開発環境ファビコンと管理バーのスタイル設定がブラウザに自動反映されています。"
 
 #. Found in faq paragraph.
 msgid "Yes! When you upload or select a new development favicon from the media library, the plugin provides a cropping tool just like the native WordPress Site Icon feature."
@@ -35,11 +51,11 @@ msgstr "有効にすると、現在のドメインをチェックします。ド
 
 #. Found in faq paragraph.
 msgid "No. The plugin only overrides the favicon URL dynamically when it detects that you are accessing the site via one of your configured development URLs (or auto-detected extensions). Your live site will continue to load its normal configured site icon."
-msgstr "いいえ。設定された開発用URL (または自動検知されたドメイン) からアクセスされた場合のみ、ファビコンの URL を動的に上書きします。本番環境の URL でアクセスしている間は、通常通り設定されているサイトアイコンが読み込まれます。"
+msgstr "いいえ。設定された開発用 URL (または自動検知されたドメイン) からアクセスされた場合のみ、ファビコンの URL を動的に上書きします。本番環境の URL でアクセスしている間は、通常通り設定されているサイトアイコンが読み込まれます。"
 
 #. Found in faq header.
 msgid "Does it support image cropping?"
-msgstr "画像の切り抜き (クロップ) には対応していますか？"
+msgstr "画像の切り抜き (クロップ) には対応していますか ?"
 
 #. Found in faq header.
 msgid "What if I don't have a specific development favicon to upload?"
@@ -68,10 +84,10 @@ msgstr "<code>dev-favicon-switcher</code> フォルダーを <code>/wp-content/p
 #. Found in description paragraph.
 msgid ""
 "Development Source:\n"
-"This plugin is developed using npm and webpack. You can find the human-readable source code and build tools in our public repository: https://github.com/karasunouta/dev-favicon-switcher"
+"This plugin is developed using npm and webpack. You can find the human-readable source code and build tools in our <a href=\"https://github.com/karasunouta/dev-favicon-switcher\">public repository</a>."
 msgstr ""
 "開発用ソースコード:\n"
-"このプラグインは npm と webpack を使用して開発されています。人間が読める形式のソースコードとビルドツールは、公開リポジトリで確認できます: https://github.com/karasunouta/dev-favicon-switcher"
+"このプラグインは npm と webpack を使用して開発されています。人間が読める形式のソースコードとビルドツールは、<a href=\"https://github.com/karasunouta/dev-favicon-switcher\">公開リポジトリ</a>で確認できます。"
 
 #. Found in description paragraph.
 msgid "Perfect for developers working with local environments, staging servers, and migration tools like All-in-One WP Migration."
@@ -103,7 +119,7 @@ msgstr "<strong>簡単なアイコン管理</strong>: WordPress 標準のメデ�
 
 #. Found in description list item.
 msgid "<strong>Custom Development URLs</strong>: Specify exact URLs where the development favicon should appear (supports multiple URLs)."
-msgstr "<strong>カスタム URL 設定</strong>: 開発用ファビコンを表示させたい特定の URL を個別に指定できます (複数 URL を設定可能) 。"
+msgstr "<strong>カスタム URL 設定</strong>: 開発用ファビコンを表示させたい特定の URL を個別に指定できます (複数 URL を設定可能)。"
 
 #. Found in description list item.
 msgid "<strong>Automatic Environment Detection</strong>: Automatically applies the development favicon on common local domains (<code>.local</code>, <code>.test</code>, <code>.dev</code>)."
@@ -121,13 +137,95 @@ msgstr "画像を正方形に切り抜いてから開発環境ファビコンと
 msgid "Clicking \"Select Dev Favicon\" opens the Media Library popup to choose a custom image."
 msgstr "「開発環境ファビコンを選択」をクリックすると、メディアライブラリからカスタム画像を選択できます。"
 
-#. Screenshot description.
-msgid "The default dev favicon already active in browser tabs immediately after activation — no setup required."
-msgstr "有効化すると即座にブラウザーのタブに適用される、デフォルトの開発環境ファビコン。初期設定なしで動作します。"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Security: Escaped admin bar CSS output modifier with <code>esc_attr()</code>."
+msgstr "セキュリティ: 管理バー CSS 出力の修飾子を <code>esc_attr()</code> でエスケープしました。"
 
-#. Screenshot description.
-msgid "The plugin settings screen where you choose your development icon."
-msgstr "開発環境用のアイコンを選択するためのプラグイン設定ページ。"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Change: Updated plugin display name to Karasunouta Dev Favicon Switcher."
+msgstr "変更: プラグインの表示名を「Karasunouta Dev Favicon Switcher」に更新しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Compatibility: Verified compatibility with WordPress 7.2."
+msgstr "互換性: WordPress 7.2との互換性を確認しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Adjusted Japanese translation spacing and punctuation to align with the WordPress translation style guide."
+msgstr "修正: 日本語の翻訳の空白と句読点を WordPress 翻訳スタイルガイドに適合化。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added a link to the detailed setup guide."
+msgstr "詳細な設定ガイド記事へのリンクを追加。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added .distignore to the exclusion list in .distignore."
+msgstr ".distignore の除外リストに .distignore を追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added .distignore to exclude development files from the distribution package."
+msgstr "開発用ファイルを配布パッケージから除外するために .distignore ファイルを追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed a formatting issue in the readme.txt changelog."
+msgstr "readme.txt の変更履歴における書式の問題を修正しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Reduced the number of tags to 5 for WordPress.org compliance."
+msgstr "WordPress.org の規約に準じてタグを5点に削減しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Updated version numbering."
+msgstr "バージョン番号を更新。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added \"admin bar\" tag and improved feature descriptions in readme.txt."
+msgstr "readme.txtに「admin bar」タグと機能についての説明を追加。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Updated readme.txt"
+msgstr "readme.txt を更新"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Published on WP.org"
+msgstr "WP.org で公開"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added \"Clear Settings\" button for admin bar styles."
+msgstr "管理バー表示スタイルの「設定をクリア」するボタンを追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added \"Restore Default\" button for admin bar styles."
+msgstr "管理バー表示スタイルを「デフォルトに戻す」ボタンを追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added \"Force apply\" option for admin bar styles."
+msgstr "管理バー表示スタイルを「強制的に反映」するオプションを追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added admin bar styling options."
+msgstr "管理バーのスタイル設定オプションを追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Adjusted the naming conventions for JS files and translation files."
+msgstr "JSファイルと翻訳ファイルの命名則を調整しました。"
 
 #. Found in changelog list item.
 #, gp-priority: low
